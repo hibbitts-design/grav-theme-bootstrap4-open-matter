@@ -1,3 +1,9 @@
+# v6.4.35
+## 12/11/2026
+
+1. [](#bugfix)
+    * A button linking to a page of the site (such as /course/modules/week-1) now starts from the site's own folder, so it works when Grav is installed in a folder such as /my-site
+
 # v6.4.34
 ## 11/27/2026
 
